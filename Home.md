@@ -1,0 +1,2 @@
+Welcome to the embedSim wiki!
+embedSim is an open source project which aims to build effective simulations for real world engineering problems. The amin focus right now is on control system problems trying to simulate the control software with effective hardware models. 
