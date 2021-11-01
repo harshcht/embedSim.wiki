@@ -1,0 +1,3 @@
+In order to drive the buck converter a pwm source is needed. The pwm source is also implemented as a class in python. The time_frac class variable is the fraction of a period that has passed and if time_frac is greater than the duty cycle d , it switches the state to 0. As the time frac reaches one (completion of a time period), the output state and time_frac are switched  to zero.
+
+![](https://github.com/harshcht/embedSim/blob/main/wiki_images/Screenshot%20from%202021-11-01%2014-07-06.png)
