@@ -5,4 +5,4 @@ In  order to pass information from one model to another or from a controller to 
 
 When a simulation is being run all the components are stored in list (in the python environment) and all the nodes are stored in an array (in the c++ src). The values stored in each node can be accessed from python using the getNodeVal function (values are also be assgined using putNodeVal function). During execution all components are executed one by one. Depending on its function each component will read data from the nodes and then assign output value to output nodes (nodes by themselves are not input or output, but a component should know where to read from and where to put data). the figure bellow demonstrates this execution : 
 
-
+![](https://github.com/harshcht/embedSim/blob/main/wiki_images/diapython_singke_thread_execution.png)
